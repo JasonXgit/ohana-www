@@ -166,6 +166,23 @@ section { padding: 5rem 0; }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0 1.8rem; padding: 0; list-style: none; }
 .chips li { font-size: .82rem; font-weight: 600; padding: .35rem .8rem; border-radius: 999px; background: rgba(233, 178, 58, .14); color: #ffd98c; border: 1px solid rgba(233, 178, 58, .3); }
 
+/* While We Wait */
+.game-feature.wait { background: linear-gradient(135deg, #1b1035, #3a137a 55%, #6a0dad); color: #f3ecff; grid-template-columns: 1.05fr 1fr; }
+.game-feature.wait h2 { color: #ffd60a; }
+.game-feature.wait p { color: #e2d6f7; }
+.game-feature.wait .tag { color: #ff8cc6; }
+.game-feature.wait .chips li { background: rgba(224, 37, 127, .16); color: #ffc2df; border-color: rgba(224, 37, 127, .4); }
+.mini-list { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .55rem; }
+.mini-list li { color: #d9cbf2; font-size: .96rem; padding-left: 1.1rem; position: relative; }
+.mini-list li::before { content: ""; position: absolute; left: 0; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: #ffd60a; }
+.mini-list strong { color: #fff; margin-right: .25rem; }
+.btn-wait { background: #e0257f; color: #fff; }
+.btn-wait:hover { background: #f03b92; color: #fff; }
+.soon { display: inline-block; margin: .6rem 0 0 .4rem; font-size: .88rem; font-weight: 600; color: #cdbdf0; padding: .45rem .9rem; border-radius: 999px; border: 1px dashed rgba(205, 189, 240, .5); }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; padding: 2.4rem 2.4rem 2.4rem 0; align-self: center; }
+.shots img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 14px 30px rgba(10, 4, 30, .45); border: 1px solid rgba(255, 255, 255, .12); }
+.shots img.wide { grid-column: 1 / -1; border-radius: 18px; }
+
 /* Stats */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; text-align: center; }
 .stat strong { display: block; font-family: var(--font-display); font-size: 2.6rem; color: var(--ocean); line-height: 1.1; }
@@ -282,6 +299,8 @@ form.card:hover { transform: none; }
   .hero-art { max-width: 440px; margin-inline: auto; width: 100%; }
   .game-feature .art { min-height: 260px; order: -1; }
   .game-feature .copy { padding: 2.2rem; }
+  .game-feature.wait { grid-template-columns: 1fr; }
+  .shots { padding: 0 2.2rem 2.2rem; max-width: 560px; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .grid-3 { gap: 1rem; }
   .grid-3 .card { padding: 1.4rem; }
